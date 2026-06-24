@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tienda premium de peces frescos y ahumados, comederos automáticos y asesoría para crianza de peces. Calidad garantizada." />
+  <title>AquaRed | Peces Frescos & Ahumados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="navbar__logo" id="logo-link">
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="18" cy="20" rx="16" ry="10" fill="#e50914" opacity="0.9"/>
+          <path d="M30 20 Q38 13 36 20 Q38 27 30 20Z" fill="#e50914"/>
+          <circle cx="10" cy="17" r="2" fill="#fff"/>
+        </svg>
+        <span class="logo-text">Aqua<span class="logo-accent">Red</span></span>
+      </a>
+
+      <nav class="navbar__nav" id="main-nav">
+        <a href="#frescos" class="nav-link" id="nav-frescos">Peces Frescos</a>
+        <a href="#ahumados" class="nav-link" id="nav-ahumados">Peces Ahumados</a>
+        <a href="#comederos" class="nav-link" id="nav-comederos">Comederos</a>
+        <a href="#asesoria" class="nav-link" id="nav-asesoria">Asesoría</a>
+      </nav>
+
+      <button class="cart-btn" id="cart-toggle-btn" aria-label="Abrir carrito de compras">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="inicio">
+    <div class="hero__particles" id="particles"></div>
+    <div class="container hero__content">
+      <div class="hero__badge">🐟 Premium Quality</div>
+      <h1 class="hero__title">
+        Sabor del Mar<br/>
+        <span class="text-red">Directo a Tu Mesa</span>
+      </h1>
+      <p class="hero__subtitle">
+        Peces frescos y ahumados de la más alta calidad, comederos automáticos de última generación y asesoría experta para la crianza de peces.
+      </p>
+      <div class="hero__actions">
+        <a href="#frescos" class="btn btn--primary" id="hero-cta-primary">Ver Productos</a>
+        <a href="#asesoria" class="btn btn--ghost" id="hero-cta-secondary">Consultoría</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num">100%</span>
+          <span class="stat__label">Natural</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">24h</span>
+          <span class="stat__label">Frescura</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">+10</span>
+          <span class="stat__label">Años de Exp.</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__image-side">
+      <div class="hero__img-frame">
+        <img src="assets/peces_frescos.png" alt="Peces frescos premium" class="hero__img" />
+        <div class="hero__img-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PECES FRESCOS ============ -->
+  <section class="section" id="frescos">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Línea 1</span>
+        <h2 class="section__title">Peces <span class="text-red">Frescos</span></h2>
+        <p class="section__desc">Capturados diariamente, mantenidos en frío para garantizar la máxima frescura y sabor natural.</p>
+      </div>
+      <div class="products-grid" id="frescos-grid">
+        <!-- Generado dinámicamente por catalog.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PECES AHUMADOS ============ -->
+  <section class="section section--alt" id="ahumados">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Línea 2</span>
+        <h2 class="section__title">Peces <span class="text-red">Ahumados</span></h2>
+        <p class="section__desc">Proceso artesanal de ahumado con maderas selectas. Sabor intenso y duradero.</p>
+      </div>
+      <div class="products-grid" id="ahumados-grid">
+        <!-- Generado dinámicamente por catalog.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMEDEROS AUTOMÁTICOS ============ -->
+  <section class="section" id="comederos">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Accesorios</span>
+        <h2 class="section__title">Comederos <span class="text-red">Automáticos</span></h2>
+        <p class="section__desc">Tecnología de punta para la alimentación inteligente de tus peces. Programables, precisos y confiables.</p>
+      </div>
+      <div class="products-grid" id="comederos-grid">
+        <!-- Generado dinámicamente por catalog.js -->
+      </div>
+    </div>
+    <div class="container comederos-features">
+      <div class="feature-card" id="feat-programable">
+        <div class="feature-card__icon">⏰</div>
+        <h3>Programable</h3>
+        <p>Configura horarios de alimentación precisos desde tu smartphone.</p>
+      </div>
+      <div class="feature-card" id="feat-dosificacion">
+        <div class="feature-card__icon">🎯</div>
+        <h3>Dosificación Exacta</h3>
+        <p>Control de porciones milimétrico para evitar el desperdicio de alimento.</p>
+      </div>
+      <div class="feature-card" id="feat-resistente">
+        <div class="feature-card__icon">🛡️</div>
+        <h3>Resistente al Agua</h3>
+        <p>Diseño hermético IP67 para uso en exteriores e interiores.</p>
+      </div>
+      <div class="feature-card" id="feat-bateria">
+        <div class="feature-card__icon">🔋</div>
+        <h3>Batería Duradera</h3>
+        <p>Hasta 6 meses de autonomía con pilas AA estándar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ASESORÍA ============ -->
+  <section class="section section--alt" id="asesoria">
+    <div class="container">
+      <div class="asesoria-layout">
+        <div class="asesoria__info">
+          <span class="section__tag">Servicio Experto</span>
+          <h2 class="section__title">Asesoría para<br/><span class="text-red">Criar Peces</span></h2>
+          <p class="asesoria__desc">
+            Nuestro equipo de expertos acuicultores te guiará paso a paso en el montaje y operación de tu granja de peces. Desde la selección de especies hasta la optimización de producción.
+          </p>
+          <img src="assets/asesoria.png" alt="Servicio de asesoría para crianza de peces" class="asesoria__img" />
+          <ul class="asesoria__list">
+            <li id="item-especies">✅ Selección de especies y densidades</li>
+            <li id="item-agua">✅ Calidad y manejo del agua</li>
+            <li id="item-alimentacion">✅ Planes de alimentación optimizados</li>
+            <li id="item-sanidad">✅ Sanidad y prevención de enfermedades</li>
+            <li id="item-cosecha">✅ Cosecha y comercialización</li>
+            <li id="item-rentabilidad">✅ Análisis de rentabilidad y negocio</li>
+          </ul>
+        </div>
+
+        <div class="asesoria__form-wrap">
+          <form class="asesoria-form" id="asesoria-form" novalidate>
+            <h3 class="form-title">Solicitar Asesoría</h3>
+            <div class="form-group">
+              <label for="form-name">Nombre Completo</label>
+              <input type="text" id="form-name" name="name" placeholder="Tu nombre" required />
+            </div>
+            <div class="form-group">
+              <label for="form-phone">Teléfono / WhatsApp</label>
+              <input type="tel" id="form-phone" name="phone" placeholder="+57 300 000 0000" required />
+            </div>
+            <div class="form-group">
+              <label for="form-email">Correo Electrónico</label>
+              <input type="email" id="form-email" name="email" placeholder="tu@correo.com" required />
+            </div>
+            <div class="form-group">
+              <label for="form-type">Tipo de Crianza</label>
+              <select id="form-type" name="type">
+                <option value="">-- Seleccionar --</option>
+                <option value="tilapia">Tilapia</option>
+                <option value="trucha">Trucha</option>
+                <option value="cachama">Cachama</option>
+                <option value="carpa">Carpa</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="form-message">Cuéntanos tu proyecto</label>
+              <textarea id="form-message" name="message" placeholder="Describe brevemente tu proyecto o las dudas que tienes..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="asesoria-submit-btn">
+              Enviar Solicitud 🚀
+            </button>
+            <div class="form-success" id="form-success" hidden>
+              ✅ ¡Solicitud enviada! Te contactamos muy pronto.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#inicio" class="navbar__logo">
+          <svg class="logo-icon" viewBox="0 0 40 40" fill="none">
+            <ellipse cx="18" cy="20" rx="16" ry="10" fill="#e50914" opacity="0.9"/>
+            <path d="M30 20 Q38 13 36 20 Q38 27 30 20Z" fill="#e50914"/>
+            <circle cx="10" cy="17" r="2" fill="#fff"/>
+          </svg>
+          <span class="logo-text">Aqua<span class="logo-accent">Red</span></span>
+        </a>
+        <p>Calidad premium del mar a tu mesa.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Productos</h4>
+        <a href="#frescos">Peces Frescos</a>
+        <a href="#ahumados">Peces Ahumados</a>
+        <a href="#comederos">Comederos Automáticos</a>
+      </div>
+      <div class="footer__links">
+        <h4>Servicios</h4>
+        <a href="#asesoria">Asesoría Crianza</a>
+        <a href="#asesoria">Consultoría</a>
+      </div>
+      <div class="footer__contact">
+        <h4>Contacto</h4>
+        <p>📞 +57 300 000 0000</p>
+        <p>📧 info@aquared.com</p>
+        <p>📍 Colombia</p>
+      </div>
+    </div>
+    <div class="footer__copy">
+      <p>© 2024 AquaRed · Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <!-- ============ CARRITO LATERAL ============ -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-panel" id="cart-panel" aria-label="Carrito de compras">
+    <div class="cart-panel__header">
+      <h2>🛒 Tu Carrito</h2>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="Cerrar carrito">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <div class="cart-empty" id="cart-empty">
+        <span>🐟</span>
+        <p>Tu carrito está vacío</p>
+        <a href="#frescos" class="btn btn--ghost btn--sm" id="cart-empty-link">Ver Productos</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cart-footer" hidden>
+      <div class="cart-total">
+        <span>Total:</span>
+        <strong id="cart-total-price">$0</strong>
+      </div>
+      <button class="btn btn--primary btn--full" id="cart-whatsapp-btn">
+        📱 Pedir por WhatsApp
+      </button>
+      <p class="cart-note">Te contactaremos para confirmar tu pedido.</p>
+    </div>
+  </aside>
+
+  <!-- ============ TOAST ============ -->
+  <div class="toast" id="toast"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
